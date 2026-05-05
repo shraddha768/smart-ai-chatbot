@@ -1,0 +1,71 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "responses": [
+        "Hello!",
+        "Hi there!",
+        "Welcome!"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "see you",
+        "goodbye"
+      ],
+      "responses": [
+        "Goodbye!",
+        "See you soon!"
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!"
+      ]
+    },
+
+    {
+      "tag": "ai",
+      "patterns": [
+        "what is ai",
+        "machine learning",
+        "what is chatbot"
+      ],
+      "responses": [
+        "AI means Artificial Intelligence.",
+        "Machine learning helps systems learn from data.",
+        "A chatbot is a software application that talks with users."
+      ]
+    },
+
+    {
+      "tag": "name",
+      "patterns": [
+        "what is your name",
+        "who are you"
+      ],
+      "responses": [
+        "I am Smart AI Chatbot."
+      ]
+    }
+
+  ]
+}
